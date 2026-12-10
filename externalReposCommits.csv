@@ -1,3 +1,3 @@
 CommitID,LocalRepoName,TargetDirectory
-1a91cd4c4c556ed3f6cb900f0ce7474b2e65560c,ide,lib\vs\core
-e34aecefc68a159a6825f6719870c82a1f19e8c9,tcp,lib\vs\iot
+731d80d0393fbbdee4ae29fabb049ce591bbdf54,ide,lib\vs\core
+7f71b157e64bdaa0a67175a196d2d5b2024f8f45,tcp,lib\vs\iot
